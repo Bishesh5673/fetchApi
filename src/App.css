@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.child {
+  border: 1px solid black;
+  width: 300px;
+  padding: 15px;
+
+  border-radius: 40px;
+  background-color: white;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+img{
+    width: 100%;
+    /* height: 200px; */
+}
+
+.true {
+  display: flex;
+  flex-wrap: wrap;
+  /* flex-direction: column; */
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  background-color: gray;
+}
